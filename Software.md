@@ -1,13 +1,24 @@
+This is an intro sentence to my Wiki page.
+
+[[_TOC_]]
 
 
-| Prototype Hardware| Name | Use  |
-| ------ | ------ | ------ |
-| <img src=""  width="160"> | **Wemos D1 Mini**<br>ESP-8266 MCU  | |
-| <img src=""  width="160"> | **UBlox M8U**<br>GPS Breakout | |
-| <img src=""  width="160"> | **BME680**<br>Environmental<br>Sensor Breakout | |
-| <img src=""  width="160"> | **MAX30105**<br>Optical Particle<br>Sensor | |
-| <img src=""  width="160"> | **MICS-2714**<br>NOx Sensor | |
-| <img src=""  width="160"> | **Solar Panel**<br>270mA 5.5V<br>137x81mm | |
-| <img src=""  width="160"> | **GNSS Antenna**<br>1558-1610Mhz | |
-| <img src=""  width="160"> | **LiPo Battery**<br>1200mah 3.7V | |
+## User Guide
+to be implemented
+
+## Design Overview
+The Interactive Map and Time Series Plots pages were developed with two primary design aspects in mind. User experience and performance. The following aspects were considered for user experience design:
+- *Minimalism*: The user interface takes up only a small portion of the display, allowing for the large interactive map to occupy a vast majority of space on the user's screen.
+- *Simplicity*: All elements to control every aspect of that page is in view - or easily accessible - at all times. By using the fully responsive Bootstrap framework, we were able to create just two pages that serve all types of devices. The user interface scales to allow simple interaction any device, including mobile devices where the interface was designed to be used by many users with only one hand.
+- *Performance*: All visual components of the page have been created using CSS with the exception of data markers which are SVGs. This allows scalability and smooth performance on most devices.
+
+| Screenshots |
+| :----------:|
+
+## Credits
+| Resources Used  |        |                                                                                   
+| :--------------:| :----- |
+| <img src="" height="70">|[**LeaftletJS 1.6**](http://www.leafletjs.com)|
+|<img src="" height="70">|[**Bootstrap 4.5**](http://www.getbootstrap.com) |
+|<img src="" height="70">|[**ESRI World Imagery**<br>Tileset](https://www.arcgis.com/home/webmap/viewer.html?useExisting=1) | 
 
