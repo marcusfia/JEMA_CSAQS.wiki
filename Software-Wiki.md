@@ -9,7 +9,7 @@
 
 
 <a name="Guide"/>
-## User Guide
+## User Guide - Interactive Map
 to be implemented
 
 
