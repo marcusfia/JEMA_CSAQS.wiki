@@ -1,7 +1,7 @@
 ##### Table of Contents  
 [User Guide](#Guide)  
-[Design ](#Design )  
-  
+[Design](#Design)  
+[Credits](#Credits)  
 
 
 
@@ -13,6 +13,7 @@ to be implemented
 
 
 
+<a name="Design"/>
 
 ## Design Overview
 The Interactive Map and Time Series Plots pages were developed with two primary design aspects in mind. User experience and performance. The following aspects were considered for user experience design:
@@ -22,6 +23,8 @@ The Interactive Map and Time Series Plots pages were developed with two primary 
 
 | Screenshots |
 | :----------:|
+
+<a name="Credits"/>
 
 ## Credits
 | Resources Used  |        |                                                                                   
