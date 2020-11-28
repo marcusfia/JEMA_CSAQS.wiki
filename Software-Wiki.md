@@ -32,6 +32,7 @@ The Interactive Map and Time Series Plots pages were developed with two primary 
 The payload that is expected to be ingested into the interactive map is formatted in the [2016 RFC7946](https://tools.ietf.org/html/rfc7946) specification of [geoJSON](https://geojson.org/). This was chosen because LeafletJS has native support for ingesting geoJSON formatted data and parsing it for use on their maps. We also felt that due to the wide range of GIS software suites and tools that support geoJSON, it would provide a high level of future compatibility.
 
 
+> Our geoJSON payload:
 ```javascript
 {
   "type": "FeatureCollection",
