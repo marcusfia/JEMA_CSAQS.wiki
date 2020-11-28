@@ -81,7 +81,7 @@ feature.properties.vcc
 feature.properties.nox
 feature.properties.time
 ```
-Above we see that using basic JavaScript syntax for accessing objects, the data is now fully available and ready to use in our interactive map page.
+Above we see that by using basic JavaScript syntax for accessing objects, the data is now fully available and ready to be consumed by the front-end.
 
 
 
