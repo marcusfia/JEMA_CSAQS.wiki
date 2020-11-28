@@ -1,9 +1,9 @@
 ## Table of Contents  
 ***
 ### Software
-#### [User Guide](#Guide)  
-#### [Design](#Design)  
-#### [Credits](#Credits)  
+#### [User Guide](https://github.com/marcusfia/JEMA_CSAQS/wiki/Software-Wiki#Guide)  
+#### [Design](https://github.com/marcusfia/JEMA_CSAQS/wiki/Software-Wiki#Design)  
+#### [Credits](https://github.com/marcusfia/JEMA_CSAQS/wiki/Software-Wiki#Credits)  
 ***
 ### Hardware
 
