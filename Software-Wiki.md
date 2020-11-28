@@ -24,6 +24,68 @@ The Interactive Map and Time Series Plots pages were developed with two primary 
 | Screenshots |
 | :----------:|
 
+
+
+
+## Technicals
+
+The payload that is expected to be ingested into the interactive map is formatted in the [2016 RFC7946](https://tools.ietf.org/html/rfc7946) specification of [geoJSON](https://geojson.org/)
+```javascript
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -917120936,
+          414834969
+        ]
+      },
+      "properties": {
+        "clientID": "trappist",
+        "temp": "25.5",
+        "humidity": "24.97",
+        "pressure": "986.46",
+        "altitude": "176525",
+        "voc": "32293",
+        "red": "3129",
+        "green": "294",
+        "IR": "3239",
+        "vcc": "3.31",
+        "nox": "2.15",
+        "time": ""
+      }
+    }
+  ]
+}
+```
+Latitude and Longitude data is fed directly into LeafletJS which takes care of parsing and applying the point to their map for each payload.
+
+
+```javascript
+feature.properties.clientID
+feature.properties.temp
+feature.properties.humidity
+feature.properties.pressure
+feature.properties.altitude
+feature.properties.voc
+feature.properties.red
+feature.properties.green
+feature.properties.IR
+feature.properties.vcc
+feature.properties.nox
+feature.properties.time
+```
+Above we see that using basic JavaScript syntax for accessing objects, the data is now fully available and ready to use in our interactive map page.
+
+
+
+
+
+
+
 <a name="Credits"/>
 
 ## Credits
