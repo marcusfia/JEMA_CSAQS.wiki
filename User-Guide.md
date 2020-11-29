@@ -26,7 +26,7 @@
 _**Note that the data modal can be closed by either clicking the close button, or by clicking<br />
  anywhere outside the bounds of the modal._
 
-> Information about the sensors collecting the data displays on these plots can be found [here](https://github.com/marcusfia/JEMA_CSAQS/wiki/Hardware-Wiki#PrototypeHardware)
+> Information about the sensors collecting the data displayed on these plots can be found [here](https://github.com/marcusfia/JEMA_CSAQS/wiki/Hardware-Wiki#PrototypeHardware)
 
 ***
 
@@ -41,6 +41,6 @@ the device also has an additional feature. You can now use touch gestures to swi
 _**Note that the data modal can be closed by either clicking the close button, or by clicking<br />
  anywhere outside the bounds of the modal._
 
-> Information about the sensors collecting the data displays on these plots can be found [here](https://github.com/marcusfia/JEMA_CSAQS/wiki/Hardware-Wiki#PrototypeHardware)
+> Information about the sensors collecting the data displayed on these plots can be found [here](https://github.com/marcusfia/JEMA_CSAQS/wiki/Hardware-Wiki#PrototypeHardware)
 
 ***
