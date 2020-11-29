@@ -6,6 +6,6 @@
 #### [Credits](https://github.com/marcusfia/JEMA_CSAQS/wiki/Software-Wiki#Credits)  
 ***
 ### Hardware
-#### [Prototype](https://github.com/marcusfia/JEMA_CSAQS/wiki/Hardware-Wiki/#PrototypeHardware) 
-
+#### [Prototype Hardware](https://github.com/marcusfia/JEMA_CSAQS/wiki/Hardware-Wiki/#PrototypeHardware) 
+#### [MQTT Payload](https://github.com/marcusfia/JEMA_CSAQS/wiki/Hardware-Wiki/#MQTTpayload) 
 
