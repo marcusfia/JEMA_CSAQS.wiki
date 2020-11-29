@@ -1,1 +1,1 @@
-[Return to top of page](#top)
+# [Return to top of page](#top)
