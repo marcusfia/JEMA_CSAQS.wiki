@@ -8,7 +8,9 @@
 | <img src="https://github.com/marcusfia/JEMA_CSAQS/blob/main/wiki/images/mics.jpg"  width="160"> | [**MICS-2714**<br>NOx Sensor](https://sgx.cdistore.com/datasheets/sgx/1107-Datasheet-MiCS-2714.pdf)<br>$8.75 | <img src="https://github.com/marcusfia/JEMA_CSAQS/blob/main/wiki/images/solarpanel.jpg"  width="160"> | [**Solar Panel**<br>270mA 5.5V<br>137x81mm](https://www.seeedstudio.com/1-5W-Solar-Panel-81X137.html)<br>$5.95 ||
 | <img src="https://github.com/marcusfia/JEMA_CSAQS/blob/main/wiki/images/antenna.jpg" width="160"> | [**GNSS Antenna**<br>1558-1610Mhz]()<br>$20.00 |<img src="https://github.com/marcusfia/JEMA_CSAQS/blob/main/wiki/images/batt.jpg" width="160"> | [**LiPo Battery**<br>1200mAH 3.7V](https://cdn-shop.adafruit.com/product-files/258/C101-_Li-Polymer_503562_1200mAh_3.7V_with_PCM_APPROVED_8.18.pdf)<br>$9.95 |
 
-Cost of 1 full prototype without tax/shipping/volume discounts: $162.53 + cost of PCB board/wire/solder/acrylic 
+Cost of 1 full prototype without tax/shipping/volume discounts: $156.53 + cost of PCB board/wire/solder/acrylic
+
+_note: Sparkfun has stopped producing the MAX30105 breakout used in our prototypes. It has been replaced by the MAX30101 breakout ($19.95)_
 
 ***
 <a name="MQTTpayload"/>
