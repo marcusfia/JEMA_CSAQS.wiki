@@ -58,8 +58,7 @@ The payload that is expected to be ingested into the interactive map is formatte
   ]
 }
 ```
-Latitude and Longitude data is fed directly into LeafletJS which takes care of parsing and applying the point to their map for each payload.
-
+Latitude and Longitude data is fed directly into LeafletJS which takes care of parsing the data. Parsed data is then processed by our JavaScript file which assembles a data marker for each sensor.
 
 ```javascript
 feature.properties.clientID
