@@ -6,4 +6,6 @@
 #### [Credits](https://github.com/marcusfia/JEMA_CSAQS/wiki/Software-Wiki#Credits)  
 ***
 ### Hardware
+#### [User Guide](https://github.com/marcusfia/JEMA_CSAQS/wiki/Hardware-Wiki/#PrototypeHardware) 
+
 
