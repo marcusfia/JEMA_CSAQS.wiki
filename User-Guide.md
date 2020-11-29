@@ -26,7 +26,7 @@
 #### Mobile Version:
 
 Aside from being smaller in size after adapting to the display size of your mobile device,<br />
-the device also has an additional feature. You can now use touch gestures to swipe right or left<br />
+the modal plot display has an additional feature. You can now use touch gestures to swipe right or left<br />
  to quickly cycle through the data plots.
 
 <img src="https://github.com/marcusfia/JEMA_CSAQS/blob/main/wiki/images/mobile-data-modal_user_guide.jpg" width="60%" />
