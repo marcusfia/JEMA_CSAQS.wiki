@@ -12,8 +12,8 @@ to be implemented
 ## Design Overview
 The Interactive Map and Time Series Plots pages were developed with two primary design aspects in mind. User experience and performance. The following aspects were considered for user experience design:
 - *Minimalism*: The user interface takes up only a small portion of the display, allowing for the large interactive map to occupy a vast majority of space on the user's screen.
-- *Simplicity*: All elements to control every aspect of that page is in view - or easily accessible - at all times. By using the fully responsive Bootstrap framework, we were able to create just two pages that serve all types of devices. The user interface scales to allow simple interaction any device, including mobile devices where the interface was designed to be used by many users with only one hand.
-- *Performance*: All visual components of the page have been created using CSS with the exception of data markers which are SVGs. This allows scalability and smooth performance on most devices.
+- *Simplicity*: All elements to control every aspect of that page is in view - or easily accessible - at all times. By using the fully responsive Bootstrap framework, we were able to create a single page to display sensor data. The user interface scales to allow simple interaction on any device, including mobile devices where the interface was designed to be used by many users with only one hand.
+- *Performance*: All visual components of the page have been created using CSS with the exception of the modal navigation glyphs and data markers which are SVG. This allows scalability and smooth performance on most devices.
 
 | Screenshots |
 | :----------:|
