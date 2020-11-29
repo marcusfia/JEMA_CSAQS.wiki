@@ -1,4 +1,4 @@
-<a name="top"/>
+<a name="PrototypeHardware"/>
 
 ## Prototype Hardware:
 | | |  | |
@@ -11,6 +11,7 @@
 Cost of 1 full prototype without tax/shipping/volume discounts: $162.53 + cost of PCB board/wire/solder/acrylic 
 
 ***
+<a name="MQTTpayload"/>
 
 ## Payload
 Data is concatenated into a string that adheres to the JSON format. It is then transmitted to AWS IoT Core using the MQTT protocol. Typical size is roughly 302 bytes per payload, which includes the 2 byte MQTT control header.
