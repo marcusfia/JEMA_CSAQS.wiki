@@ -8,8 +8,8 @@
 
 ***
 
-## The Payload
-It is sent in JSON format using the MQTT protocol. Typical size is roughly 300 bytes per payload.
+## Payload
+Data is concatenated into a string that adheres to the JSON format. It is then transmitted to AWS IoT Core using the MQTT protocol. Typical size is roughly 302 bytes per payload, which includes the 2 byte MQTT control header.
 > **Example Payload:**
 ```json
 {
