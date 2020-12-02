@@ -11,7 +11,7 @@
 
 
 
-> When the page is first loaded, it loads with a traditional labelled map.
+> When the page is first loaded, it loads with a traditional labelled map. The map-zoom level adjusts itself automatically as the page loads to ensure any sensor that exists is visible on the loaded map.
 
 <img src="https://github.com/marcusfia/JEMA_CSAQS/blob/main/wiki/images/fullmap.jpg" width="80%" />
 
