@@ -15,7 +15,7 @@ _note: Sparkfun has stopped producing the MAX30105 breakout used in our prototyp
 ***
 <a name="MQTTpayload"/>
 
-## Payload
+## MQTT Payload
 Data is concatenated into a string that adheres to the JSON format. It is then transmitted to AWS IoT Core using the MQTT protocol. Typical size is roughly 302 bytes per payload, which includes the 2 byte MQTT control header. The contents and structure of the payload can be altered with simple modification to the JSON.ino firmware file.
 > **Example Payload:**
 ```json
