@@ -8,7 +8,7 @@
 <a href="dataMap"> 
 
 ### Interactive Data Map
-
+<img src="https://github.com/marcusfia/JEMA_CSAQS/blob/main/wiki/images/fullmap.jpg" width="80%" />
 <img src="https://github.com/marcusfia/JEMA_CSAQS/blob/main/wiki/images/active_inactive_sensors.jpg" width="80%" />
 
 ***
