@@ -1,7 +1,7 @@
 | User Guide Contents|
 | ----- |
-| [The Data Map](https://github.com/marcusfia/JEMA_CSAQS/wiki/User-Guide#dataMap)    |
-| [The Data Modal](https://github.com/marcusfia/JEMA_CSAQS/wiki/User-Guide#dataModal) |
+| [The Data Map](#dataMap)    |
+| [The Data Modal](#dataModal) |
 
 ***
 
