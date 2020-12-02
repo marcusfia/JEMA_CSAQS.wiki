@@ -50,6 +50,8 @@
 * Desktop platform: click an active data marker with mouse to activate.
 * Mobile device: tap a data marker with your finger to activate.
 
+_*Note: Clicking an inactive marker will show the last data readings before it went offline_
+
 #### Desktop Version:
 
 <img src="https://github.com/marcusfia/JEMA_CSAQS/blob/main/wiki/images/desktop-data-modal_user_guide.jpg" width="60%" />
