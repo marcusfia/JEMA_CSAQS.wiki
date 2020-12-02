@@ -4,7 +4,7 @@ Welcome to the JEMA_CSAQS wiki!
 ***
 ### Software
 #### [User Guide](https://github.com/marcusfia/JEMA_CSAQS/wiki/User-Guide---Interactive-Map/)  
-#### [About](https://github.com/marcusfia/JEMA_CSAQS/wiki/Software-Wiki#Design)  
+#### [About](https://github.com/marcusfia/JEMA_CSAQS/wiki/About-the-Software)  
 #### [Attributions](https://github.com/marcusfia/JEMA_CSAQS/wiki/Software-Wiki#Credits)  
 ***
 ### Hardware
