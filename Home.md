@@ -8,7 +8,7 @@ Welcome to the JEMA_CSAQS wiki!
 #### [Attributions](https://github.com/marcusfia/JEMA_CSAQS/wiki/Software-Wiki#Credits)  
 ***
 ### Hardware
-#### [User Guide - Hardware](https://github.com/marcusfia/JEMA_CSAQS/wiki/user-guide)  
+#### [User Guide - Hardware](https://github.com/marcusfia/JEMA_CSAQS/wiki/User-Guide---Hardware)  
 #### [Prototype Hardware](https://github.com/marcusfia/JEMA_CSAQS/wiki/Hardware-Wiki/#PrototypeHardware) 
 #### [MQTT Payload](https://github.com/marcusfia/JEMA_CSAQS/wiki/Hardware-Wiki/#MQTTpayload) 
 
