@@ -29,7 +29,7 @@
 
 > You can select the various data types reported to the data dashboard using the menu at the bottom. Each data type has it's own color scale.
 
-<img src="https://github.com/marcusfia/JEMA_CSAQS/blob/main/wiki/images/desktop_menu.jpg" width="80%" />
+<img src="https://github.com/marcusfia/JEMA_CSAQS/blob/main/wiki/images/desktop_menu2.jpg" width="80%" />
 
 ***
 
