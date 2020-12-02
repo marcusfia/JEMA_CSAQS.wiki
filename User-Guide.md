@@ -1,11 +1,11 @@
-| User Guide Contents|
+| Interactive Map - User Guide Contents|
 | ----- |
 | [The Data Map](#dataMap)    |
 | [The Data Modal](#dataModal) |
 
 ***
 
-<a href="dataMap"> 
+<a name="dataMap"> 
 
 ### Interactive Data Map
 
@@ -45,7 +45,7 @@ data value on the data scale. Grayed out circles indicate sensors that are offli
 
 ***
 
-<a href="dataModal">
+<a name="dataModal">
 
 ### Time Series Data Modal
 
