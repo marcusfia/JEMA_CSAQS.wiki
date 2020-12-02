@@ -1,11 +1,5 @@
 <a name="top"/>
 
-<a name="Guide"/>
-
-## User Guide - Interactive Map
-to be implemented
-
-
 
 <a name="Design"/>
 
