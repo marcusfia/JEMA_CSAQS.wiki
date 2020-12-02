@@ -10,27 +10,26 @@
 ### Interactive Data Map
 
 
-|When the page is first loaded, it loads with a traditional labelled map. |
-| ----- |
-|<img src="https://github.com/marcusfia/JEMA_CSAQS/blob/main/wiki/images/fullmap.jpg" width="80%" />|
+When the page is first loaded, it loads with a traditional labelled map.
+
+<img src="https://github.com/marcusfia/JEMA_CSAQS/blob/main/wiki/images/fullmap.jpg" width="80%" />
 
 
 
-| Toggling satellite allows you to view a terrain base map. |
-| ----- |
-| <img src="https://github.com/marcusfia/JEMA_CSAQS/blob/main/wiki/images/terrain_map.jpg" width="80%" /> |
+Toggling satellite mode allows you to view a terrain base map.
+
+<img src="https://github.com/marcusfia/JEMA_CSAQS/blob/main/wiki/images/terrain_map.jpg" width="80%" />
 
 
-| You can select the various data types reported to the data dashboard using the menu at the bottom. Each data type has it's own color scale. |
-| ----- |
-|<img src="https://github.com/marcusfia/JEMA_CSAQS/blob/main/wiki/images/desktop_menu.jpg" width="80%" />|
+ You can select the various data types reported to the data dashboard using the menu at the bottom. Each data type has it's own color scale.
+
+<img src="https://github.com/marcusfia/JEMA_CSAQS/blob/main/wiki/images/desktop_menu.jpg" width="80%" />
 
 
-| The circles on the map represent a sensor. An active sensor will have a color coordinated with it's data value on the data scale. Grayed out circles indicate sensors that are offline. Offline sensors display the latest data collected by that sensor before going offline. |
-| ----- |
-|<img src="https://github.com/marcusfia/JEMA_CSAQS/blob/main/wiki/images/active_inactive_sensors.jpg" width="80%" />|
+The circles on the map represent a sensor. An active sensor will have a color coordinated with it's data value on the data scale. Grayed out circles indicate sensors that are offline. Offline sensors display the latest data collected by that sensor before going offline.
 
-</p>
+<img src="https://github.com/marcusfia/JEMA_CSAQS/blob/main/wiki/images/active_inactive_sensors.jpg" width="80%" />
+
 
 ***
 
