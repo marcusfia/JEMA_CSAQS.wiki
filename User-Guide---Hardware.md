@@ -10,7 +10,6 @@ _to be implemented by hardware team_
 
 ## Security: How to create and load certificates to the device.
 
-***
 
 #### After adding the your device to AWS IoT Core, select the certificates option in the IoT Core menu and click 'Create certificate'.
 
