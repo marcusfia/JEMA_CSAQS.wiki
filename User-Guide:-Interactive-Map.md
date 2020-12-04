@@ -11,14 +11,14 @@
 
 
 
-> When the page is first loaded, it loads with a traditional labelled map. The map-zoom level adjusts<br> itself automatically as the page loads to ensure any sensor that exists is visible on the loaded map.
+When the page is first loaded, it loads with a traditional labelled map. The map-zoom level adjusts<br> itself automatically as the page loads to ensure any sensor that exists is visible on the loaded map.
 
 <img src="https://github.com/marcusfia/JEMA_CSAQS/blob/main/wiki/images/fullmap.jpg" width="100%" />
 
 
 ***
 
-> Toggling satellite mode allows you to view a terrain base map.
+Toggling satellite mode allows you to view a terrain base map.
 
 <img src="https://github.com/marcusfia/JEMA_CSAQS/blob/main/wiki/images/terrain_map.jpg" width="100%" />
 
@@ -27,7 +27,7 @@
 
 
 
-> You can select the various data types reported to the data dashboard using the menu at the bottom. <br>Each data type has it's own color scale.
+You can select the various data types reported to the data dashboard using the menu at the bottom. <br>Each data type has it's own color scale.
 
 <img src="https://github.com/marcusfia/JEMA_CSAQS/blob/main/wiki/images/desktop_menu2.jpg" width="100%" />
 
@@ -42,10 +42,11 @@ data value on the data scale. Grayed out circles indicate sensors that are offli
 
 ***
 
-> The Mobile version of the interactive map functions identically to the desktop version with the exception of several things:<br> 
-The menu is now hidden by default to maximize the view of the map. Tapping the 'Filters' button brings the menu into view, <br>
-and all buttons accessible on the desktop version are accessed here. To close the menu, click the 'Filters' button <br>
-again, or click anywhere in the map area.
+The Mobile version of the interactive map functions identically to the desktop version with the exception of several things:<br> 
+
+* The menu is now hidden by default to maximize the view of the map.
+* Tapping the 'Filters' button brings the menu into view, and all buttons accessible on the desktop version are accessed here. 
+* To close the menu, tap the 'Filters' button, or tap anywhere in the map area.
 
 <img src="https://github.com/marcusfia/JEMA_CSAQS/blob/main/wiki/images/mobile.jpg" width="100%" />
 
