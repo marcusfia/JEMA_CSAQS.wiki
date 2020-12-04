@@ -16,6 +16,7 @@ _to be implemented by hardware team_
 <kbd>
     <img src="https://github.com/marcusfia/JEMA_CSAQS/blob/main/wiki/images/cert_1.png" width="100%" />
 </kbd>
+
 ***
 
 #### Upon successful creation of certificates, download only the "Certificate for this thing" and the private key file.  Then click the link to download the 'root CA for AWS IoT'.
@@ -40,6 +41,7 @@ _to be implemented by hardware team_
 <kbd>
     <img src="https://github.com/marcusfia/JEMA_CSAQS/blob/main/wiki/images/cert_4.png" width="100%" />
 </kbd>
+
 ***
 
 #### Then for private key, enter openssl rsa -in xxx-private.pem.key -out private.der -outform DER and openssl x509 -in AmazonRootCA1.pem -out ca.der -outform DER
