@@ -4,7 +4,7 @@
 
 ## General Setup / Flashing Your MCU
 
-<to be implemented by hardware team>
+_to be implemented by hardware team_
 
 ***
 
