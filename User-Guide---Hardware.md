@@ -7,7 +7,7 @@
 
 ***
 
-## How to load certificates to the device
+## Security: How to create and load certificates to the device.
 
 ***
 
