@@ -40,7 +40,14 @@ data value on the data scale. Grayed out circles indicate sensors that are offli
 
 <img src="https://github.com/marcusfia/JEMA_CSAQS/blob/main/wiki/images/active_inactive_sensors.jpg" width="100%" />
 
+***
 
+> The Mobile version of the interactive map functions identically to the desktop version with the exception of several things:<br> 
+The menu is now hidden by default to maximize the view of the map. Tapping the 'Filters' button brings the menu into view, <br>
+and all buttons accessible on the desktop version are accessed here. To close the menu, click the 'Filters' button <br>
+again, or click anywhere in the map area.
+
+<img src="https://github.com/marcusfia/JEMA_CSAQS/blob/main/wiki/images/mobile.jpg" width="100%" />
 
 
 ***
