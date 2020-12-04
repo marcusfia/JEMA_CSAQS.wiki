@@ -2,7 +2,7 @@
 
 ***
 
-## General Setup
+## General Setup / Flashing Your MCU
 
 
 ***
