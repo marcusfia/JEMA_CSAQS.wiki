@@ -1,6 +1,6 @@
 | Interactive Map - User Guide Contents|
 | ----- |
-| [The Data Map](#dataMap)    |
+| [The Interactive Map](#dataMap)    |
 | [The Data Modal](#dataModal) |
 
 ***
