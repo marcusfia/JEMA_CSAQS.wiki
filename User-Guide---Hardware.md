@@ -2,7 +2,12 @@
 
 ***
 
-## Loading certificates to the device:
+## General Setup
+
+
+***
+
+## How to load certificates to the device
 
 ***
 
