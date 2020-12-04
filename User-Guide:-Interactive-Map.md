@@ -86,9 +86,10 @@ the modal plot display has an additional feature. You can now use touch gestures
     <img src="https://github.com/marcusfia/JEMA_CSAQS/blob/main/wiki/images/mobile-data-modal_user_guide.jpg" width="100%" />
 </kbd>
 
+
 _**Note that the data modal can be closed by either clicking the close button, or by clicking<br />
  anywhere outside the bounds of the modal._
 
-> Information about the sensors collecting the data displayed on these modals can be found [here](https://github.com/marcusfia/JEMA_CSAQS/wiki/Hardware-Wiki#PrototypeHardware)
+> Information about the sensors collecting the data displayed on these modals can be found [here](https://github.com/marcusfia/JEMA_CSAQS/wiki/About-the-Hardware)
 
 ***
