@@ -11,7 +11,7 @@ _to be implemented by hardware team_
 ## Security: How to create and load certificates to the device.
 
 
-#### After adding the your device to AWS IoT Core, select the certificates option in the IoT Core menu and click 'Create certificate'.
+#### After adding your device to AWS IoT Core, select the certificates option in the IoT Core menu and click 'Create Certificate'.
 
 <kbd>
     <img src="https://github.com/marcusfia/JEMA_CSAQS/blob/main/wiki/images/cert_1.png" width="100%" />
@@ -28,7 +28,7 @@ _to be implemented by hardware team_
 ***
 
 
-#### Here you will only need to download the file: Amazon Root CA 1 (circled in screen capture)
+#### Here you will only need to download the file: Amazon Root CA 1 (circled in the screen capture)
 
 <kbd>
     <img src="https://github.com/marcusfia/JEMA_CSAQS/blob/main/wiki/images/cert_3.png" width="100%" />
@@ -36,7 +36,7 @@ _to be implemented by hardware team_
 
 ***
 
-#### After downloading the three files, store them in a folder on your computer and open the folder location in a command prompt. Run Openssl by typing 'openssl'. If you do not have OpenSSL installed, you can find instructions to install it on windows here: [https://tecadmin.net/install-openssl-on-windows/](https://tecadmin.net/install-openssl-on-windows/). Will openssl running, run the first of 3 commands: openssl x509 -in xxx-certificate.pem.crt -out cert.der -outform DER 
+#### After downloading the three files, store them in a folder on your computer and open the folder location in a command prompt. Run Openssl by typing 'openssl'. If you do not have OpenSSL installed, you can find instructions to install it on windows here: [https://tecadmin.net/install-openssl-on-windows/](https://tecadmin.net/install-openssl-on-windows/). Will OpenSSL running, run the first of 3 commands: `openssl x509 -in xxx-certificate.pem.crt -out cert.der -outform DER` 
 
 <kbd>
     <img src="https://github.com/marcusfia/JEMA_CSAQS/blob/main/wiki/images/cert_4.png" width="100%" />
@@ -44,7 +44,7 @@ _to be implemented by hardware team_
 
 ***
 
-#### Then for private key, enter openssl rsa -in xxx-private.pem.key -out private.der -outform DER and openssl x509 -in AmazonRootCA1.pem -out ca.der -outform DER
+#### Then for private key, run `rsa -in xxx-private.pem.key -out private.der -outform DER` and finally for the certificate authority cert: `x509 -in AmazonRootCA1.pem -out ca.der -outform DER`
 
 #### You should now see three new files in the folder: "ca", "cert", and "private".
 
