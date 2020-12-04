@@ -55,5 +55,5 @@
 
 #### Open the Arduino IDE. The next step will be to load the certificates to the device. To do this step you will need to have the ESP8266 Filesystem Loader installed. A great guide to install this is located at [https://randomnerdtutorials.com/install-esp8266-filesystem-uploader-arduino-ide/](https://randomnerdtutorials.com/install-esp8266-filesystem-uploader-arduino-ide/). After installation, you will see the "ESP8266 Sketch Data Upload" option in the Tools menu:
 
-<img src="https://github.com/marcusfia/JEMA_CSAQS/blob/main/wiki/images/cert_7.png" width="100%" />
+<img src="https://github.com/marcusfia/JEMA_CSAQS/blob/main/wiki/images/dataupload.png" width="100%" />
 
