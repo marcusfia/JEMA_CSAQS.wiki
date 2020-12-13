@@ -14,16 +14,6 @@
 | <img src="https://cdn-blog.adafruit.com/uploads/2011/07/usblipo_LRG.jpg"  width="160"> | [**MCP73833**<br> USB LiIon/LiPoly charger - v1.2](https://www.adafruit.com/product/259)| Regulates the battery as to not allow the solar panel to over charge also function as a way to charge the battery through a USB mini-B  |
 | <img src="https://www.ti.com/graphics/folders/partimages/INA331.jpg"  width="160"> | [**74LVC2G53**<br>2-channel analog multiplexer/demultiplexer](uploads/0b3d941560a115793baeb22ea43d0cd2/multiplexerDataSheet.pdf)| Is used to swap The analog pin from reading the battery voltage to the NOx sensors and back  |
 
-## Prototype Hardware:
-| | |  | |
-| ------ | ------ | ------ | ------ |
-| <img src="https://github.com/marcusfia/JEMA_CSAQS/blob/main/wiki/images/wemosd1.jpg"  width="160"> | [**Wemos D1 Mini**<br>ESP-8266 MCU](https://docs.wemos.cc/en/latest/d1/d1_mini.html#documentation)<br>$9.00  |<img src="https://github.com/marcusfia/JEMA_CSAQS/blob/main/wiki/images/NEO-M8U.jpg"  width="160">| [**UBlox M8U**<br>GPS Breakout](https://cdn.sparkfun.com/assets/6/d/7/c/6/NEO-M8U_DataSheet__UBX-15015679_.pdf)<br>$69.95 |
-| <img src="https://github.com/marcusfia/JEMA_CSAQS/blob/main/wiki/images/BME680.jpg"  width="160"> | [**BME680**<br>Environmental<br>Sensor Breakout](https://cdn.sparkfun.com/assets/8/a/1/c/f/BME680-Datasheet.pdf)<br>$18.95 | <img src="https://github.com/marcusfia/JEMA_CSAQS/blob/main/wiki/images/max30105.jpg"  width="160"> | [**MAX30105**<br>LED Optical Particle<br>Sensor](https://cdn.sparkfun.com/assets/learn_tutorials/5/7/7/MAX30105_3.pdf)<br>$13.95 |
-| <img src="https://github.com/marcusfia/JEMA_CSAQS/blob/main/wiki/images/mics.jpg"  width="160"> | [**MICS-2714**<br>NOx Sensor](https://sgx.cdistore.com/datasheets/sgx/1107-Datasheet-MiCS-2714.pdf)<br>$8.75 | <img src="https://github.com/marcusfia/JEMA_CSAQS/blob/main/wiki/images/solarpanel.jpg"  width="160"> | [**Solar Panel**<br>270mA 5.5V<br>137x81mm](https://www.seeedstudio.com/1-5W-Solar-Panel-81X137.html)<br>$5.95 ||
-| <img src="https://github.com/marcusfia/JEMA_CSAQS/blob/main/wiki/images/antenna.jpg" width="160"> | [**GNSS Antenna**<br>1558-1610Mhz]()<br>$20.00 |<img src="https://github.com/marcusfia/JEMA_CSAQS/blob/main/wiki/images/batt.jpg" width="160"> | [**LiPo Battery**<br>1200mAH 3.7V](https://cdn-shop.adafruit.com/product-files/258/C101-_Li-Polymer_503562_1200mAh_3.7V_with_PCM_APPROVED_8.18.pdf)<br>$9.95 |
-
-Cost of 1 full prototype without tax/shipping/volume discounts: $156.53 + cost of PCB board/wire/solder/acrylic
-
 _note: Sparkfun has stopped producing the MAX30105 breakout used in our prototypes. It has been replaced by the MAX30101 breakout ($19.95)_
 
 ***
