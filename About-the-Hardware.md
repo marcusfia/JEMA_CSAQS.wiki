@@ -1,5 +1,19 @@
 <a name="PrototypeHardware"/>
 
+
+| Prototype Hardware| Name | Use  |
+| ------ | ------ | ------ |
+| <img src="https://github.com/marcusfia/JEMA_CSAQS/blob/main/wiki/images/wemosd1.jpg"  width="160"> | [**Wemos D1 Mini**<br>ESP-8266 MCU](uploads/58bcce4ebeb75721a106e564013c5772/0A-ESP8266__Datasheet__EN_v4.3.pdf)  | The Microcontroller for the array of sensors. Can wirelessly access the internet which is used to gather the time and send out the full data pack of sensor readings. It has One Analog read which is being split up with a multiplexer to read both the Battery voltage level and the NOx sensor value as well.  |
+| <img src="https://github.com/marcusfia/JEMA_CSAQS/blob/main/wiki/images/BME680.jpg"  width="160"> | [**UBlox M8U**<br>GPS Breakout](https://www.sparkfun.com/products/16329) | A GPS module it is being used to gather latitude, Longitude, altitude as well as satellites in view (SIV). These readings are gathered from an I2C bus.   |
+| <img src="https://github.com/marcusfia/JEMA_CSAQS/blob/main/wiki/images/BME680.jpg"  width="160"> | [**BME680**<br>Environmental<br>Sensor Breakout](https://www.sparkfun.com/products/16466) | BME680 is a Environmental sensor that is used to gather Temperature, Pressure, Volatile organic compounds (VOC) and humidity and is read in to the microcontroller through the I2C bus |
+| <img src="https://github.com/marcusfia/JEMA_CSAQS/blob/main/wiki/images/max30105.jpg"  width="160"> | [**MAX30105**<br>Optical Particle<br>Sensor](https://www.sparkfun.com/products/retired/14045) | Max30105 is a particulate sensor that using red, green, and IR values which can be calibrated to find the concentration of particulates in the air and is read in through an I2C bus to the device |
+| <img src="https://github.com/marcusfia/JEMA_CSAQS/blob/main/wiki/images/mics.jpg"  width="160"> | [**MICS-2714**<br>NOx Sensor](https://sgx.cdistore.com/products/detail/mics2714-sgx-sensortech/333416/) | Nitrogen oxide sensor that reads a resistance of the sensor which can be calibrated to find the concentration of NOx particles in the air. It is read in through the Multiplexer and Analog in|
+| <img src="https://github.com/marcusfia/JEMA_CSAQS/blob/main/wiki/images/solarpanel.jpg"  width="160"> | [**Solar Panel**<br>270mA 5.5V<br>137x81mm](https://www.seeedstudio.com/1-5W-Solar-Panel-81X137.html) | Charges the Lipo batteries through sunlight and is regulated by the MCP73833 to ensure that the battery does not become over charged  |
+| <img src="https://github.com/marcusfia/JEMA_CSAQS/blob/main/wiki/images/antenna.jpg"  width="160"> | [**GNSS Antenna**<br>1558-1610Mhz](https://www.sparkfun.com/products/15246) | An antenna which is need for the NEO-M8U to receive a GPS signal  |
+| <img src="https://github.com/marcusfia/JEMA_CSAQS/blob/main/wiki/images/batt.jpg"  width="160"> | [**LiPo Battery**<br>1200mah 3.7V](https://www.adafruit.com/product/258) | The power supply of the device. Must be charged at a rate of 500mA or less. |
+| <img src="https://cdn-blog.adafruit.com/uploads/2011/07/usblipo_LRG.jpg"  width="160"> | [**MCP73833**<br> USB LiIon/LiPoly charger - v1.2](https://www.adafruit.com/product/259)| Regulates the battery as to not allow the solar panel to over charge also function as a way to charge the battery through a USB mini-B  |
+| <img src="uploads/4896ca59ca6291cfdc7378984fd875fa/multiplexer.jpg"  width="160"> | [**74LVC2G53**<br>2-channel analog multiplexer/demultiplexer](uploads/0b3d941560a115793baeb22ea43d0cd2/multiplexerDataSheet.pdf)| Is used to swap The analog pin from reading the battery voltage to the NOx sensors and back  |
+
 ## Prototype Hardware:
 | | |  | |
 | ------ | ------ | ------ | ------ |
