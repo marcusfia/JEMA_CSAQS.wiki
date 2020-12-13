@@ -12,7 +12,7 @@
 | <img src="https://github.com/marcusfia/JEMA_CSAQS/blob/main/wiki/images/antenna.jpg"  width="160"> | [**GNSS Antenna**<br>1558-1610Mhz](https://www.sparkfun.com/products/15246) | An antenna which is need for the NEO-M8U to receive a GPS signal  |
 | <img src="https://github.com/marcusfia/JEMA_CSAQS/blob/main/wiki/images/batt.jpg"  width="160"> | [**LiPo Battery**<br>1200mah 3.7V](https://www.adafruit.com/product/258) | The power supply of the device. Must be charged at a rate of 500mA or less. |
 | <img src="https://cdn-blog.adafruit.com/uploads/2011/07/usblipo_LRG.jpg"  width="160"> | [**MCP73833**<br> USB LiIon/LiPoly charger - v1.2](https://www.adafruit.com/product/259)| Regulates the battery as to not allow the solar panel to over charge also function as a way to charge the battery through a USB mini-B  |
-| <img src="uploads/4896ca59ca6291cfdc7378984fd875fa/multiplexer.jpg"  width="160"> | [**74LVC2G53**<br>2-channel analog multiplexer/demultiplexer](uploads/0b3d941560a115793baeb22ea43d0cd2/multiplexerDataSheet.pdf)| Is used to swap The analog pin from reading the battery voltage to the NOx sensors and back  |
+| <img src="https://www.ti.com/graphics/folders/partimages/INA331.jpg"  width="160"> | [**74LVC2G53**<br>2-channel analog multiplexer/demultiplexer](uploads/0b3d941560a115793baeb22ea43d0cd2/multiplexerDataSheet.pdf)| Is used to swap The analog pin from reading the battery voltage to the NOx sensors and back  |
 
 ## Prototype Hardware:
 | | |  | |
